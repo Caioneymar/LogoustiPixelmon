@@ -1,0 +1,2 @@
+# LogoustiPixelmon
+Servidor da Tropa
